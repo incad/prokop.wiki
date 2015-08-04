@@ -7,7 +7,7 @@ Datová struktura systému Prokop je tvořena třemi částmi:
 
 Popis definice vlastních datových zdrojů a analytických modulů je na stránce [Zdroje a moduly](ZdrojeModuly).
 
-![http://prokop.googlecode.com/svn/wiki/DatovaStrukturaProkop.png](http://prokop.googlecode.com/svn/wiki/DatovaStrukturaProkop.png)
+![DatovaStrukturaProkop](DatovaStrukturaProkop.png)
 
 
 ## Úplný DDL skript ##
